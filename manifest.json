@@ -1,0 +1,31 @@
+{
+  "manifest_version": "1.0",
+  "org": "jshttp",
+  "repo": "range-parser",
+  "versions": [
+    {
+      "commit": "0665aca31639d799dee1d35fb10970799559ec48",
+      "parsed_at": "2026-04-10T10:02:19.473404+00:00",
+      "tag": "v1.2.0",
+      "filetree": "filetree/0665aca31639d799dee1d35fb10970799559ec48.nq.gz",
+      "blobs": [
+        "blob/e3578aadfd3a97c6ef9d74f46e07314d775c9c61.nq.gz",
+        "blob/83b2eb6b324ea4337111a6276caabc3fa10882e5.nq.gz",
+        "blob/ba2a97b57acafe13673b76a624a59ebceadb2849.nq.gz",
+        "blob/b5d3eec2b3c6ffb5eabe29754538d23f737049d5.nq.gz",
+        "blob/1b2437590aa09837190b4974f4a5fc934198f56f.nq.gz",
+        "blob/5e01eef466849ab7f41e786632cb607927bc68b1.nq.gz",
+        "blob/359995436311ca2c69c0d05c1b7ad389aa63e9b9.nq.gz",
+        "blob/0c288480304ccba1f193d723c35eef10c81f9d11.nq.gz",
+        "blob/fd1944cd1138981d6350080b879ff752743ac1b4.nq.gz",
+        "blob/29c15b08432d05cdf6bdc4b9cd1dbd78348408d5.nq.gz",
+        "blob/62562b74a3b5a79e82ca417b02e0f597d85f5e2f.nq.gz"
+      ]
+    }
+  ],
+  "commit": "commit/commit.nq.gz",
+  "branch": "branch/branch.nq.gz",
+  "tag": "tag/tag.nq.gz",
+  "issue": "issue/issue.nq.gz",
+  "pr": "pr/pr.nq.gz"
+}
